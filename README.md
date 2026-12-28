@@ -1,53 +1,31 @@
-# Retail Inventory Application — Manual Testing
+# Manual Software Testing Portfolio
 
-A portfolio project demonstrating a structured manual-testing workflow for a retail inventory application.
+A structured portfolio of manual QA practice and documented test execution.
 
-## Project overview
+## Projects
 
-| Area | Details |
-|---|---|
-| Application | Retail Inventory / inFlow Inventory |
-| Testing approach | Manual functional testing |
-| Test design | Positive, negative, and boundary-value scenarios |
-| Documentation | Test cases, execution workbook, supporting project workbook, defect observations |
+| Project | Focus | Status |
+|---|---|---|
+| [01 — Retail Inventory Testing](./README.md) | Functional, positive, negative, boundary-value testing; Excel test cases and execution records | Recorded workbook execution: 38 cases (33 passed, 5 failed) |
+| [02 — E-commerce Checkout](./projects/02-ecommerce-checkout/README.md) | Cart, coupons, checkout validation, order confirmation | Practice specification; execution pending |
+| [03 — Banking Portal](./projects/03-banking-portal/README.md) | Login, account views, transfer form validation using demo data | Practice specification; execution pending |
+| [04 — Home Service Booking](./projects/04-service-booking/README.md) | Service selection, appointment slots, booking and cancellation flows | Practice specification; execution pending |
 
-## Recorded execution summary
-
-The project report records **38 test cases: 33 passed and 5 failed**. The failed cases represent issues that require investigation and defect tracking; a passing test count alone does not establish release readiness.
-
-## Testing workflow
-
-1. Review the application's expected inventory workflows.
-2. Identify test scenarios and write test cases.
-3. Prepare positive, negative, and boundary-value checks.
-4. Execute test steps and compare actual results with expected results.
-5. Record pass/fail status and document failed observations for follow-up.
-
-## Repository contents
-
-- `inFlow_Inventory_Test_Cases_Updated (2).xlsx` — test-case and execution workbook.
-- `project_01.xlsx` — supporting project workbook.
-- `docs/` — supporting documentation.
-- `projects/` — project materials.
-
-## Testing concepts demonstrated
-
-- Manual and functional testing
+## Core QA activities
+- Requirement and workflow review
 - Test scenario and test case design
-- Positive and negative testing
-- Boundary Value Analysis
+- Positive, negative, and boundary-value testing
 - Test execution and result tracking
-- Defect observation and reporting
+- Defect reporting and retesting
+- Basic regression and usability checks
 
-## How to review
+## Supporting documentation
+- [Test Plan](./docs/TEST_PLAN.md)
+- [Defect Report Template](./docs/DEFECT_REPORT_TEMPLATE.md)
+- [Test case workbook](./inFlow_Inventory_Test_Cases_Updated%20(2).xlsx)
 
-Download the Excel workbooks and open them in Microsoft Excel or LibreOffice Calc. Review the test scenarios, steps, expected results, actual results, and recorded execution status.
-
-## Project status
-
-This is a learning and portfolio project. The execution figures above describe the recorded workbook results and should not be interpreted as independent certification of the application.
+## Important
+Only the Retail Inventory workbook has recorded execution figures in this repository. The other three projects are practice specifications and must be executed against a demo application before reporting results.
 
 ## Author
-
-**Vaibhav Mane**  
-GitHub: [@vaibhavm0100](https://github.com/vaibhavm0100)
+**Vaibhav Mane** — [@vaibhavm0100](https://github.com/vaibhavm0100)
